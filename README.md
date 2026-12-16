@@ -1,4 +1,4 @@
-# 🕵️‍♂️ Moreno Crime Network: Complex Network Analysis & Community Detection
+# Moreno Crime Network: Complex Network Analysis & Community Detection
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![NetworkX](https://img.shields.io/badge/NetworkX-3.0%2B-orange.svg)](https://networkx.org/)
@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 1. [Executive Summary](#-executive-summary)
 2. [Research Questions](#-research-questions)
@@ -37,7 +37,7 @@
 
 ---
 
-## 📖 Executive Summary
+## Executive Summary
 
 Criminal organizations and illicit collaborations are inherently relational. Law enforcement and investigative teams face critical questions:
 - *Who are the true repeat offenders (recidivists) driving persistent criminal activity?*
@@ -49,7 +49,7 @@ This project analyzes the **Moreno Crime Network** (KONECT), a bipartite network
 
 ---
 
-## 🎯 Research Questions
+## Research Questions
 
 1. **RQ1 (Structural Role Differentiation):**  
    *How can network centrality measures distinguish between distinct structural roles in a criminal organization (e.g., lone recidivists, gang leaders, and peripheral small-time offenders)?*
@@ -60,7 +60,7 @@ This project analyzes the **Moreno Crime Network** (KONECT), a bipartite network
 
 ---
 
-## 🗃️ Dataset Description & Preprocessing
+## Dataset Description & Preprocessing
 
 The dataset originates from the **Moreno Crime Network** hosted on [KONECT](http://konect.cc/networks/moreno_crime). For convenience and immediate reproducibility, the complete original dataset is also bundled directly inside the [`data/`](./data) directory of this repository.
 
@@ -82,7 +82,7 @@ To isolate criminal collaboration and co-offending dynamics:
 
 ---
 
-## 🔬 Methodology & Analytical Pipeline
+## Methodology & Analytical Pipeline
 
 ```
        Raw Bipartite Data (1,380 nodes, 1,476 edges)
@@ -110,7 +110,7 @@ To isolate criminal collaboration and co-offending dynamics:
 
 ---
 
-## 🔍 People Projection: Centrality Analysis & Disambiguation
+## People Projection: Centrality Analysis & Disambiguation
 
 A known challenge when studying projected bipartite networks is the **projection artifact**:
 > An individual participating in a single crime with 20 accomplices suddenly connects to 20 other people, yielding an artificially elevated degree or closeness score, despite participating in only one crime.
@@ -223,7 +223,7 @@ Notice the clustering of IDs in the 270s and 280s. These suspects participate to
 
 ---
 
-## 🎭 Structural Roles in the Criminal Network
+## Structural Roles in the Criminal Network
 
 Synthesizing all four centrality measures alongside co-offending frequency reveals distinct structural archetypes:
 
@@ -250,7 +250,7 @@ Synthesizing all four centrality measures alongside co-offending frequency revea
 
 ---
 
-## 🏙️ Crime Projection: Community Detection
+## Crime Projection: Community Detection
 
 To examine how crime events are structured through shared suspects, we projected the bipartite graph onto the **crimes partition** ($B_{\text{crimes}}$: 539 crime nodes, 2,343 links). We compared two foundational community detection methodologies:
 
@@ -320,7 +320,7 @@ To visualize the macro-structure of interactions between crime communities, we c
 
 ---
 
-## 🤝 Workshop Team Management Reflection
+## Workshop Team Management Reflection
 
 As part of the **Workshop Team Management** course, this project served as a case study in collaborative data science and team execution:
 
@@ -335,7 +335,7 @@ As part of the **Workshop Team Management** course, this project served as a cas
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 ├── Moreno Crime Network.ipynb       # Complete Jupyter notebook with code, plots & outputs
@@ -368,7 +368,7 @@ As part of the **Workshop Team Management** course, this project served as a cas
 
 ---
 
-## 🚀 Installation & Getting Started
+## Installation & Getting Started
 
 ### Prerequisites
 - Python 3.10 or higher
@@ -405,7 +405,7 @@ jupyter lab "Moreno Crime Network.ipynb"
 
 ---
 
-## 📚 References & Data Attribution
+## References & Data Attribution
 
 1. **KONECT Moreno Crime Network:**  
    Opsahl, T. (2011). *Moreno crime network*. The Koblenz Network Collection. [http://konect.cc/networks/moreno_crime](http://konect.cc/networks/moreno_crime)
